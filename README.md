@@ -83,3 +83,4 @@ src/
 ## License
 
 This project is available under the [MIT License](LICENSE).
+# warehouse_dashboard
